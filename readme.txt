@@ -1,0 +1,1 @@
+I built a console-based library system using Python OOP, inheritance for book types, composition with custom context managers for file handling, and modular design for maintainability.
